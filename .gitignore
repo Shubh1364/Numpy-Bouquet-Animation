@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Videos and frames you render yourself (the ones in assets/ are committed)
+/*.mp4
+/close.png
+/full.png
+legacy/*.mp4
+legacy/*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
